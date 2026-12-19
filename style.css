@@ -140,3 +140,15 @@
     .page-lede{font-size:16px}
     .prose h2{font-size:20px}
   }
+
+  /* ---- team list (qiyada) ---- */
+  .team{list-style:none; margin:18px 0 6px; padding:0; display:grid; gap:10px}
+  .team li{display:flex; justify-content:space-between; gap:16px; align-items:baseline;
+    background:#fff; border:1px solid var(--line); border-radius:12px; padding:13px 18px}
+  .team li .who{font-weight:700; color:var(--navy); font-size:17px}
+  .team li .what{color:var(--muted); font-size:15px}
+  .team li.lead{border-color:var(--gold); background:linear-gradient(180deg,#fffdf5,#fff)}
+  @media (max-width:560px){
+    .team li{flex-direction:column; gap:3px; align-items:flex-start}
+    .team li .who{font-size:16.5px}
+  }
