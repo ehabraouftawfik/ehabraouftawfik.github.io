@@ -59,9 +59,8 @@
   .hero-inner{display:flex; align-items:center; gap:28px; flex-wrap:wrap}
   .mono{
     flex:0 0 auto; width:112px; height:112px; border-radius:50%;
-    background:linear-gradient(145deg,#1d4470,#0d2036); border:2px solid var(--gold);
-    display:flex; align-items:center; justify-content:center;
-    font-size:36px; font-weight:800; color:var(--gold-soft); letter-spacing:1px;
+    border:3px solid var(--gold); background:#fff; object-fit:cover; object-position:center 22%;
+    box-shadow:0 6px 18px rgba(0,0,0,.28); display:block;
   }
   .hero-text{flex:1 1 320px; min-width:260px}
   h1{margin:0 0 6px; font-size:34px; line-height:1.35; font-weight:800}
@@ -143,6 +142,7 @@
     "addressCountry": "EG"
   },
   "telephone": "+201005353293",
+  "image": "https://ehabraouftawfik.github.io/photo.jpg",
   "nationality": {"@type": "Country", "name": "مصر"},
   "knowsLanguage": ["ar", "en"],
   "knowsAbout": [
@@ -176,7 +176,7 @@
 
 <header class="hero">
   <div class="wrap hero-inner">
-    <div class="mono" aria-hidden="true">إ.ر</div>
+    <img class="mono" src="photo.jpg" alt="أ/ إيهاب رؤوف توفيق" width="112" height="112">
     <div class="hero-text">
       <h1>أ/ إيهاب رؤوف توفيق</h1>
       <p class="latin">Ehab Raouf Tawfik</p>
